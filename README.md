@@ -3,14 +3,6 @@
 Reseek is a protein structure search and alignment algorithm which improves sensitivity in protein homolog detection
 compared to state-of-the-art methods including [DALI](https://onlinelibrary.wiley.com/doi/full/10.1002/pro.3749), [TM-align](https://academic.oup.com/nar/article-abstract/33/7/2302/2401364) and [Foldseek](https://www.biorxiv.org/content/10.1101/2022.02.07.479398.abstract). Speed is often similar to Foldseek while memory requirements are often much less, though scaling trade-offs are different.
 
-### Online structure search
-
-Search a protein structure against AFDB, PDB or BFVD with typical results in 2 to 5 minutes.
-
-<hr>
-
-[https://reseek.online](https://reseek.online)
-
 <hr>
 
 ### What's new in version 3
